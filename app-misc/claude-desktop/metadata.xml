@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE pkgmetadata SYSTEM "https://www.gentoo.org/dtd/metadata.dtd">
+<pkgmetadata>
+	<maintainer type="person">
+		<email>ursm@ursm.jp</email>
+		<name>Keita Urashima</name>
+	</maintainer>
+	<use>
+		<flag name="cowork">Pull in what Cowork needs to run tasks in a local QEMU/KVM virtual machine, and link the firmware where it looks for it</flag>
+	</use>
+</pkgmetadata>
